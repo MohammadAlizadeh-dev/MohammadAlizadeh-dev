@@ -20,5 +20,13 @@ programming, and building creative digital projects.
 
 ### 🌐 Connect With Me
 - GitHub: Mohammad Alizadeh
+🌑 Darkness Studio
+
+Follow my creative work and projects:
+
+- 📺 "YouTube" (https://www.youtube.com/@aDarknessStudio)
+- 🎬 "Aparat" (https://www.aparat.com/aDarknessStudio)
+- 💬 "Telegram" (https://t.me/aDarknessStudio)
+- 🎮 "Discord" (https://discord.gg/y3RsGfkW)
 
 ---
